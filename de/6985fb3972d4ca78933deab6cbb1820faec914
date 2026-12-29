@@ -1,0 +1,16 @@
+package-lock.json
+  h_e179a2b614d4a3 1810-1820,1948-1950,1953-1960,1963,1981-1983,1986,1989,2088-2090,2093-2098,2101,2106-2108,2115-2118,2121-2123,2126,2129,2132,2137-2139,2142-2147,2150,2164-2166,2169,2936-2938,2941-2944,2947,3241-3243
+package.json
+  h_e179a2b614d4a3 13-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "de6985fb3972d4ca78933deab6cbb1820faec914",
+  "prompts": {},
+  "humans": {
+    "h_e179a2b614d4a3": {
+      "author": "Miguel Angel Acevedo <acevedomiguel@gmail.com>"
+    }
+  }
+}
