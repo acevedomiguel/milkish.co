@@ -9,7 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.5.0"
+    "astro": "^7.5.3"
   },
   "overrides": {
     "css-select": "^7.0.0",
